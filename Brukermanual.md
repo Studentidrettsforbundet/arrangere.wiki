@@ -18,7 +18,7 @@ Denne er lik som en søknadsmal (det er en kopi av templaten), bortsett fra at h
 
 ## Hvordan legge til felt i en søknad
 
-## Typer som kan bli lagt til: 
+** Typer som kan bli lagt til: **
 * "short text": tekstboks for kortere svar.
 * "long text": tekstboks for lengre svar.
 * "number": boks for svar med kun tall.
@@ -48,7 +48,23 @@ Denne er lik som en søknadsmal (det er en kopi av templaten), bortsett fra at h
 ### Hvordan legge til et kapittel
 1. Når du står inne i templaten du vil ha, så trykker du "Add document" for å legge til et nytt kapittel.
 2. Et kapittel består av en title (string), desc (string), priority (number), attributes (map) og buttons (map) som du bør fylle inn.
-3. For at en bruker skal kunne skrive inn noe på det nye kapittelet ditt, må du først opprette en attributt, også opprette inputfelter for denne attributen. Dette er henholdsvis forklart i "Hvordan legge til et inputfelt" og "Hvordan legge til en attributt" ovenfor.
+3. For at en bruker skal kunne skrive inn noe på det nye kapittelet ditt, må du først opprette en attributt, også opprette inputfelter for denne attributten. Dette er henholdsvis forklart i "Hvordan legge til et inputfelt" og "Hvordan legge til en attributt" ovenfor.
 
 
+## Hvordan slette felt i en søknad
+Det er veldig viktig at du aldri sletter en template - da er det ikke noe som vil vises til en bruker og det vil ikke være mulig å opprette nye søknader. Gå innpå "scTemplate", "snmTemplate" eller "slTemplate" ut fra hvilken søknadsmal du vil endre på.
+
+### Hvordan slette et input-felt
+1. Gå innpå kapittel -> attributes -> input_fields og finn den input-feltet du vil slette. Ved siden av der det står "inputX", så vil det være en søppelkasse som indikerer at du vil slette feltet. Trykk på denne, så vil du få opp en ekstra pop-up som faktisk spør om du vil slette. 
+2. Det er viktig å sjekke om du kan endre på prioritet siden du har slettet et av feltene. Dette vil ikke ha noe å si for hvordan søknaden ser ut til bruekr, men det kan bli et problem etter hvert om det er mye slettinger og adding av felt.
+
+OBS: Når du først har slettet et felt, så kan det ikke angres på! Da må du eventuelt opprette det samme feltet på nytt.
+
+### Hvordan slette en attributt
+1. Gå innpå kapittel -> attributes.
+2. Velg den attributten du vil slette. Da vil du slette alle input-felter som denne attributten har.
+
+### Hvordan slette et kapittel
+1. Gå innpå den templaten hvor du vil slette en søknad. 
+2. Trykk på de tre knappene som står ovenfor "Start collection" og trykk på "delete document". Da vil du slette et helt kapittel og alle attributtene. 
 
