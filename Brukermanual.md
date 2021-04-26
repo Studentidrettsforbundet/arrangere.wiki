@@ -1,0 +1,1 @@
+I brukermanualen står det om hvordan man som admin kan ta i bruk det som ligger i Firebase. Blant annet vil en admin kunne legge til felter i en søknad, slette felter, gi brukere admin-tilgang, og ha en oversikt over alle brukere og søknader som er registrert på Arrangere.
