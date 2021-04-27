@@ -5,9 +5,9 @@ All data ligger under Firestore. Brukere som er opprettet kan sees under Authent
 ## Oppbygningen av en søknadsmal (template)
 
 * Et dokument tilsvarer et kapittel. Et kapittel er i denne sammenhengen et overordnet begrep som omfatter flere attributter som skal ligge på samme sted i søknaden. Det korresponderer til ChapterWrapper i koden.
-* Et kapittel er består av en tittel, beskrivelse, prioritet, en liste med knapper og en liste med attributter. Attributter er i denne sammenhengen en overordnet begrep som omfatter flere input-felter. Det vil si at et kapittel har flere attributter, mens en attributt har flere input-felter. Det korresponderer til InputWrapper i koden.
-* En attributt i listen attributes har en beskrivelse, priritet og en liste med input-felter (input_fields). Listen med input-felter er selve input-feltet der brukeren kan skrive inn ting.
-* Et input-felt består av beskrivelse, prioritet, type og value. Input-feltet sin type korresponderer til ShortText.tsx, LongText.tsx... osv i koden.
+* Et kapittel består av en tittel, beskrivelse, prioritet, en liste med knapper og en liste med attributter. Attributter er i denne sammenhengen et overordnet begrep som omfatter flere inputfelter. Det vil si at et kapittel har flere attributter, og en attributt har flere inputfelter. Det korresponderer til InputWrapper i koden.
+* En attributt i listen attributes har en beskrivelse, prioritet og en liste med inputfelter (input_fields). Listen med inputfelter er selve feltet der brukeren kan skrive inn ting.
+* Et inputfelt består av beskrivelse, prioritet, type og value. Inputfeltet sin type korresponderer til ShortText.tsx, LongText.tsx... osv. i koden.
 
 Under ser du et bilde av kapittelet "økonomi" (som heter economy" i databasen), og hva som er attributter og inputfelter som tilhører attributtene.
 
@@ -18,8 +18,8 @@ Under ser du et bilde av kapittelet "økonomi" (som heter economy" i databasen),
 ## Oppbygning av en søknad (innsendt eller påbegynt)
 Denne er lik som en søknadsmal (det er en kopi av templaten), bortsett fra at her er alt nøstet en gang til lengre inn. Det vil si at i "snmApplications", "scApplications" og "slApplications" så tilsvarer ett dokument én søknad. 
 
-* På det ytterste laget har vi alle kapitlene (acitvites, general, economy..) sammen med en del andre felter som må til for å koble bruker opp mot søknad. Det er blant annet lagt til status-felt som forteller om søknaden er påbegynt (in progress) eller innsendt (submitted), date for når søknaden er opprettet, user_id, user_email og user_oganization.
-* Hvert kapittel har én eller flere attributter, som igjen har én eller flere inputfelter. På disse inputfeltene (input1, input2, input3..), så vil man se hva som faktisk er lagret på søknaden som bruker har skrevet inn.
+* På det ytterste laget har vi alle kapitlene (acitivites, general, economy..) sammen med en del andre felter som må til for å koble bruker opp mot søknad. Det er blant annet lagt til status-felt som forteller om søknaden er påbegynt (in progress) eller innsendt (submitted), dato for når søknaden er opprettet, user_id, user_email og user_organization.
+* Hvert kapittel har én eller flere attributter, som igjen har én eller flere inputfelter. Under value på disse inputfeltene (input1, input2, input3..), så vil man se hva som faktisk er lagret på søknaden som bruker har skrevet inn.
 
 ## Hvordan legge til felt i en søknad
 
