@@ -4,12 +4,15 @@ All data ligger under Firestore. Brukere som er opprettet kan sees under Authent
 
 ## Oppbygningen av en søknadsmal (template)
 
-> [Skal legge til et bilde her som viser hvordan Firebase ser ut kontra frontend]
-
 * Et dokument tilsvarer et kapittel. Et kapittel er i denne sammenhengen et overordnet begrep som omfatter flere attributter som skal ligge på samme sted i søknaden. Det korresponderer til ChapterWrapper i koden.
 * Et kapittel er består av en tittel, beskrivelse, prioritet, en liste med knapper og en liste med attributter. Attributter er i denne sammenhengen en overordnet begrep som omfatter flere input-felter. Det vil si at et kapittel har flere attributter, mens en attributt har flere input-felter. Det korresponderer til InputWrapper i koden.
 * En attributt i listen attributes har en beskrivelse, priritet og en liste med input-felter (input_fields). Listen med input-felter er selve input-feltet der brukeren kan skrive inn ting.
 * Et input-felt består av beskrivelse, prioritet, type og value. Input-feltet sin type korresponderer til ShortText.tsx, LongText.tsx... osv i koden.
+
+Under ser du et bilde av kapittelet "økonomi" (som heter economy" i databasen), og hva som er attributter og inputfelter som tilhører attributtene.
+
+<img src="https://user-images.githubusercontent.com/43408175/116200152-43a7a700-a738-11eb-933d-6771761441a8.png" width="800">
+<img src="https://user-images.githubusercontent.com/43408175/116200144-40acb680-a738-11eb-8190-c84e0a9f9156.png" width="800">
 
 
 ## Oppbygning av en søknad (innsendt eller påbegynt)
