@@ -73,3 +73,31 @@ OBS: Når du først har slettet et felt, så kan det ikke angres på! Da må du 
 1. Gå innpå den templaten hvor du vil slette en søknad. 
 2. Trykk på de tre knappene som står ovenfor "Start collection" og trykk på "delete document". Da vil du slette et helt kapittel og alle attributtene. 
 
+
+## Hvordan gi en bruker admin-tilgang
+Du kan se alle brukerne som lages i Authentication i Firebase, men de kan også sees under collection "user" i Firestore. Det er i denne collectionen du må endre for å gi en bruker admin-tilgang.
+
+1. Gå inn på "user"-collection i Firestore.
+2. Finn den brukeren du vil gi admintilgang til. Et dokument tilsvarer én bruker. Det nummeret du ser som står på hvert dokument er bruker IDen til hver bruker. 
+3. Trykk på dokumentet (brukeren) og gå til "role"-feltet. Dette skal normalt være tomt om det er en vanlig bruker.
+4. Skriv inn "admin" i dette feltet.
+
+Når dette er gjort vil brukeren få admintilgang.
+
+## Hvordan legge til en organisasjon
+
+1. Gå innpå Firestore og under collection "organizations".
+2. Klikk "add document".
+3. Kall dokumentet det organisasjonen heter.
+4. Legg til tre felter: account_number, organization og organization_number. Account_number er kontonummeret til organisasjonen, organization er hva organisasjonen heter og organization_number er organisasjonsnummeret. Alle feltene skal være av type string.
+
+Se dokumentet "exampleOrg" for hvordan det skal se ut.
+
+## Hvordan koble en bruker opp mot en organisasjon
+For å koble en bruker opp mot en organisasjon, så må denne organiasasjonen allerede finnes. Om den ikke finnes, følg "Hvordan legge til en organisasjon" før du begynner på dette steget.
+
+1. Gå inn på collection "user" og finn den brukeren du vil koble en organisasjon opp mot.
+2. På brukeren går du til feltet "organization".
+3. På dette feltet skriver du inn hvilken organisasjon det skal være. Her er det viktig at du skriver navnet på det dokumentet heter i "organizations"-collection. For å ta eksempelet ovenfor, så kalte jeg mitt dokument "exampleOrg" - det er da dette navnet jeg må skrive inn på brukeren sitt felt "organization": "exampleOrg".
+
+
