@@ -41,8 +41,7 @@
     -   Vi hadde aldri jobbet med det, og begynte ikke å bruke det før helt på slutten da produktet skulle innleveres, så det kan nok med fordel implementeres flere plasser.
 -   **Legge til flere unit tester**
     -   Det er kun skrevet tester for noe funksjonalitet. Blant annet logikken bak det å opprette opprette og slette søknader.
--   **Endre URL på den deploya sida**
--   **En bruker bør ikke kunne slette en søknad når den er sendt inn**
+-   **Endre URL på den deploya sida.**
 
 # Utfordringer
 
