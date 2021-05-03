@@ -1,5 +1,4 @@
-
-> I denne artikkelen vil vi skrive ned utfordringer vi møtte på underveis i utviklingen, og forbedringer de kan gjøre. Det presenteres også forslag til ny funksjonalitet som kan implementeres. I tillegg skrives det om ting som bør tenkes på videre når man utvikler produktet.
+I denne artikkelen vil vi skrive ned utfordringer vi møtte på underveis i utviklingen, og forbedringer de kan gjøre. Det presenteres også forslag til ny funksjonalitet som kan implementeres. I tillegg skrives det om ting som bør tenkes på videre når man utvikler produktet.
 
 ##### Table of Contents 
 - [Forbedringer](#forbedringer)
