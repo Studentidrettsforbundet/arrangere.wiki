@@ -1,6 +1,15 @@
 
 > I denne artikkelen vil vi skrive ned utfordringer vi møtte på underveis i utviklingen, og forbedringer de kan gjøre. Det presenteres også forslag til ny funksjonalitet som kan implementeres. I tillegg skrives det om ting som bør tenkes på videre når man utvikler produktet.
 
+##### Table of Contents 
+- [Forbedringer](#forbedringer)
+- [Utfordringer](#utfordringer)
+	- [Bugs](#bugs)
+- [Nye funksjonaliteter](#funksjonaliteter)
+- [Miljøvariabler](#miljovariabler)
+
+<a name="forbedringer"/>
+
 # Forbedringer
 
 -   **Når man trykker på Lagre, så forsvinner ikke meldingen når man navigerer seg videre.**
@@ -43,6 +52,9 @@
     -   Det er kun skrevet tester for noe funksjonalitet. Blant annet logikken bak det å opprette opprette og slette søknader.
 -   **Endre URL på den deploya sida.**
 
+<a name="utfordringer"/>
+
+
 # Utfordringer
 
 -   Recoil.
@@ -55,6 +67,8 @@
 -   Vi bruker `const [loading, setLoading] = useState<boolean>()` ganske mange plasser hvor vi må vente på recoil før vi kan få lastet inn noe på siden. Det gjør slik at applikasjonen virker tregere.
 -   Recoil bruker litt tid på å sette en ny state, så det vil si at når vi oppretter en ny søknad, lagrer noe, oppretter en ny søknad, så kommer det man lagret på sist søknad opp her. Det ligger der faktisk ikke (om man trykker fram og tilbake er det borte) i Firebase, men det ser sånn ut fordi Recoil ikke klarer å sette ny applicationID før den gamle rendres. Dette ble løst med å sette en `if (loading) {wait}`, men kan nok gjøres på en enda bedre måte.
 
+<a name="bugs"/>
+
 ## Bugs
 
 -   Attributtene på en søknad (f.eks budget_file og participant_cost på economy kapittelet) blir ikke sortert etter prioritet.
@@ -63,6 +77,8 @@
 -   Går ikke an å refreshe den deploya siden, da kommer det en 404 page not found.
 -   Når man lagrer kommer det opp en alert varsel som en bekreftelse på at innholdet har blitt lagret. Denne blir værende helt til den manuelt blir krysset bort, et forslag er å legge til et tidsintervall, ihvertfall fjerne den når man bytter kapittel.
 -   Ende til ende testen send-application ettersom den trykker på "neste" knappen på en side om denne finnes. Men på siste side har denne i ettertid blitt disabled.
+
+<a name="funksjonaliteter"/>
 
 # Nye funksjonaliteter
 
@@ -76,6 +92,8 @@ Dette er egentlig brukerhistoriene vi ikke rakk. Det vi gjorde ferdig er markert
 -   Mulighet for å endre/tilbakestille passord.
 -   Admin kan ha mulighet til å godkjenne/avslå søknader.
 -   Admin kan ha mulighet til å gi feedback på en søknad, som igjen vises til brukeren som søkte. Motivasjonen bak dette er at ofte så blir den første søknaden som sendt inn feil, eller den har mangler. Da må søkeren gjøre om søknaden, og sende den inn på nytt. Vi vil kutte dette steget slik at man heller får feedback før man sender inn søknaden, og har da muligheter til å rette den opp.
+
+<a name="miljovariabler"/>
 
 # Miljøvariablene vises i GitHub
 
