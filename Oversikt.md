@@ -1,4 +1,4 @@
-## Velkommen til Arrangere sin Wiki! 
+### Velkommen til Arrangere sin Wiki! 
 
 På denne wikien kan du finne: 
 - [[Brukermanual]]. Her beskrives det hvordan du kan bruke produktet sammen med Firebase.
