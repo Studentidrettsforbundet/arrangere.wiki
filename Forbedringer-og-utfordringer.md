@@ -1,6 +1,5 @@
-Forbedringer og utfordringer til Arrangere
 
-I denne artikkelen vil vi skrive ned utfordringer vi møtte på underveis i kodingen, og forbedringer de kan gjøre. I tillegg vil vi presentere nye funksjonaliteter som de kan implementere (som vi ikke rakk).
+> I denne artikkelen vil vi skrive ned utfordringer vi møtte på underveis i kodingen, og forbedringer de kan gjøre. I tillegg vil vi presentere nye funksjonaliteter som de kan implementere (som vi ikke rakk).
 
 # Forbedringer
 
