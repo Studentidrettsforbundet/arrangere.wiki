@@ -2,6 +2,16 @@ I brukermanualen står det om hvordan man som admin kan ta i bruk det som ligger
 
 All data ligger under Firestore. Brukere som er opprettet kan sees under Authentication eller under "user"-collection i Firestore. Alle filer som er lastet opp av brukere kan sees under "Storage".
 
+#### Table of Contents
+- [Oppbygning av en søknadsmal](#template)
+- [Oppbygging av en søknad](#application)
+- [Hvordan legge til felt i en søknad](#addfield)
+- [Hvordan slette felt i en søknad](#delete)
+- [Hvordan gi en bruker admin-tilgang](#admin)
+- [Hvordan legge til en organisasjon](#organization)
+
+<a name="template"/>
+
 ## Oppbygningen av en søknadsmal (template)
 
 * Et dokument tilsvarer et kapittel. Et kapittel er i denne sammenhengen et overordnet begrep som omfatter flere attributter som skal ligge på samme sted i søknaden. Det korresponderer til ChapterWrapper i koden.
@@ -15,11 +25,15 @@ Under ser du et bilde av kapittelet "økonomi" (som heter economy" i databasen),
 <img src="https://user-images.githubusercontent.com/43408175/116200144-40acb680-a738-11eb-8190-c84e0a9f9156.png" width="800">
 
 
+<a name="application"/>
+
 ## Oppbygning av en søknad (innsendt eller påbegynt)
 Denne er lik som en søknadsmal (det er en kopi av templaten), bortsett fra at her er alt nøstet en gang til lengre inn. Det vil si at i "snmApplications", "scApplications" og "slApplications" så tilsvarer ett dokument én søknad. 
 
 * På det ytterste laget har vi alle kapitlene (acitivites, general, economy..) sammen med en del andre felter som må til for å koble bruker opp mot søknad. Det er blant annet lagt til status-felt som forteller om søknaden er påbegynt (in progress) eller innsendt (submitted), dato for når søknaden er opprettet, user_id, user_email og user_organization.
 * Hvert kapittel har én eller flere attributter, som igjen har én eller flere inputfelter. Under value på disse inputfeltene (input1, input2, input3..), så vil man se hva som faktisk er lagret på søknaden som bruker har skrevet inn.
+
+<a name="addfield"/>
 
 ## Hvordan legge til felt i en søknad
 
@@ -55,6 +69,7 @@ Denne er lik som en søknadsmal (det er en kopi av templaten), bortsett fra at h
 2. Et kapittel består av en title (string), desc (string), priority (number), attributes (map) og buttons (map) som du bør fylle inn.
 3. For at en bruker skal kunne skrive inn noe på det nye kapittelet ditt, må du først opprette en attributt, også opprette inputfelter for denne attributten. Dette er henholdsvis forklart i "Hvordan legge til et inputfelt" og "Hvordan legge til en attributt" ovenfor.
 
+<a name="delete"/>
 
 ## Hvordan slette felt i en søknad
 Det er veldig viktig at du aldri sletter en template - da er det ikke noe som vil vises til en bruker og det vil ikke være mulig å opprette nye søknader. Gå innpå "scTemplate", "snmTemplate" eller "slTemplate" ut fra hvilken søknadsmal du vil endre på.
@@ -73,6 +88,7 @@ OBS: Når du først har slettet et felt, så kan det ikke angres på! Da må du 
 1. Gå innpå den templaten hvor du vil slette en søknad. 
 2. Trykk på de tre knappene som står ovenfor "Start collection" og trykk på "delete document". Da vil du slette et helt kapittel og alle attributtene. 
 
+<a name="admin"/>
 
 ## Hvordan gi en bruker admin-tilgang
 Du kan se alle brukerne som lages i Authentication i Firebase, men de kan også sees under collection "user" i Firestore. Det er i denne collectionen du må endre for å gi en bruker admin-tilgang.
@@ -83,6 +99,8 @@ Du kan se alle brukerne som lages i Authentication i Firebase, men de kan også 
 4. Skriv inn "admin" i dette feltet.
 
 Når dette er gjort vil brukeren få admintilgang.
+
+<a name="organization"/>
 
 ## Hvordan legge til en organisasjon
 
